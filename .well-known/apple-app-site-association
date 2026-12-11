@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["349Y4LG2JR.local.aios.glass"],
+        "components": [
+          { "/": "/meta/callback" }
+        ]
+      }
+    ]
+  }
+}
